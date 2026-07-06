@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky Draw</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#060606;
+    color:white;
+}
+
+.container{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+    padding:30px;
+}
+
+.badge{
+    width:250px;
+    margin:20px auto;
+    text-align:center;
+    border:3px solid #FFD700;
+    border-radius:100px;
+    padding:15px;
+    color:#FFD700;
+    font-size:42px;
+    font-weight:800;
+    box-shadow:0 0 25px #b8860b;
+}
+
+.badge span{
+    display:block;
+    font-size:22px;
+}
+
+.title{
+    text-align:center;
+    font-size:70px;
+    font-weight:900;
+    margin-top:20px;
+}
+
+.title span{
+    color:#FFD700;
+}
+
+.subtitle{
+    text-align:center;
+    color:#bbb;
+    margin-bottom:50px;
+    letter-spacing:3px;
+}
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+
+    background:#101010;
+    border:2px solid #FFD700;
+    border-radius:25px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 0 20px rgba(255,215,0,.2);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 40px rgba(255,215,0,.5);
+
+}
+
+.rank{
+
+background:#FFD700;
+color:black;
+font-size:40px;
+font-weight:800;
+text-align:center;
+padding:15px;
+
+}
+
+.image{
+
+height:260px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#181818;
+font-size:80px;
+
+}
+
+.card h2{
+
+text-align:center;
+padding:20px 0;
+font-size:36px;
+
+}
+
+.details{
+
+padding:20px 35px;
+
+}
+
+.details li{
+
+margin:12px 0;
+color:#ddd;
+
+}
+
+.prize{
+
+margin:25px;
+background:#FFD700;
+color:black;
+padding:18px;
+text-align:center;
+font-size:40px;
+font-weight:800;
+border-radius:15px;
+
+}
+
+.bottom{
+
+margin-top:70px;
+display:grid;
+grid-template-columns:1fr 300px 1fr;
+gap:30px;
+align-items:center;
+
+}
+
+.scan-box{
+
+background:#111;
+border:2px solid #FFD700;
+padding:30px;
+border-radius:20px;
+text-align:center;
+
+}
+
+.qr{
+
+width:220px;
+height:220px;
+margin:auto;
+background:white;
+display:flex;
+justify-content:center;
+align-items:center;
+color:black;
+font-weight:bold;
+
+}
+
+.footer{
+
+margin-top:50px;
+text-align:center;
+background:#FFD700;
+padding:15px;
+color:black;
+font-weight:700;
+border-radius:50px;
+
+}
+
+@media(max-width:900px){
+
+.bottom{
+
+grid-template-columns:1fr;
+
+}
+
+.title{
+
+font-size:45px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="badge">
+100
+<span>PRIZES</span>
+</div>
+
+<h1 class="title">
+PREMIUM <span>LUCKY DRAW</span>
+</h1>
+
+<p class="subtitle">
+WIN AMAZING GADGETS • SCAN • PARTICIPATE • WIN
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="rank">1</div>
+
+<div class="image">📱</div>
+
+<h2>Mobile</h2>
+
+<div class="details">
+
+<ul>
+
+<li>Premium Smartphone</li>
+
+<li>Latest Model</li>
+
+<li>Fast Processor</li>
+
+<li>Long Battery</li>
+
+<li>High Quality Camera</li>
+
+</ul>
+
+</div>
+
+<div class="prize">
+1 Winner
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="rank">2</div>
+
+<div class="image">🎧</div>
+
+<h2>AirPods</h2>
+
+<div class="details">
+
+<ul>
+
+<li>Wireless</li>
+
+<li>Noise Cancellation</li>
+
+<li>Bluetooth 5.3</li>
+
+<li>Fast Charging</li>
+
+<li>Premium Sound</li>
+
+</ul>
+
+</div>
+
+<div class="prize">
+20 Winners
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="rank">3</div>
+
+<div class="image">⌚</div>
+
+<h2>Smart Watch</h2>
+
+<div class="details">
+
+<ul>
+
+<li>Fitness Tracker</li>
+
+<li>Heart Rate</li>
+
+<li>Water Resistant</li>
+
+<li>Notifications</li>
+
+<li>Long Battery</li>
+
+</ul>
+
+</div>
+
+<div class="prize">
+79 Winners
+</div>
+
+</div>
+
+</div>
+
+<div class="bottom">
+
+<div class="scan-box">
+
+<h2>SCAN TO JOIN</h2>
+
+<p>Quick Registration</p>
+
+</div>
+
+<div class="scan-box">
+
+<div class="qr">
+YOUR QR CODE
+</div>
+
+</div>
+
+<div class="scan-box">
+
+<h2>Lucky Draw</h2>
+
+<p>100 Total Winners</p>
+
+<p>Secure Registration</p>
+
+<p>Instant Entry</p>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+THANK YOU FOR PARTICIPATING
+
+</div>
+
+</div>
+
+</body>
+</html>
